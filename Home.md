@@ -39,9 +39,9 @@
 
 | Info | Source | Fuite volontaire ? |
 |---|---|---|
-| Personnes & rôles | | |
-| Format des e-mails | | |
-| Visible sans être destiné à l'être | | |
+| Personnes & rôles | Jean Lefevre CEO Sophie Maes - Responsable IT | |
+| Format des e-mails |  s.maes@acme-be.example| |
+| Visible sans être destiné à l'être |OUI | |
 
 **Question** : volontaire vs fuite — pourquoi la différence compte ?
 > 
