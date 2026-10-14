@@ -41,7 +41,7 @@
 |---|---|---|
 | Personnes & rôles | Jean Lefevre CEO Sophie Maes - Responsable IT | |
 | Format des e-mails |  s.maes@acme-be.example| |
-| Visible sans être destiné à l'être |OUI | |
+| Visible sans être destiné à l'être |Non | |
 
 **Question** : volontaire vs fuite — pourquoi la différence compte ?
 > 
@@ -158,8 +158,8 @@ dig ephec.be TXT +short
 |---|---|---|---|---|
 | 1 |ACME{robots_cache_le_backup} | 1 | | |
 | 2 |ACME{html_source_oublie} | 1 | | |
-| 3 | | 2 | | |
-| 4 | | 2 | | |
+| 3 |ACME{qr_code_scanne}| 2 | | |
+| 4 | ACME{zoom_sur_le_postit} | 2 | | |
 | 5 | | 2 | | |
 | 6 | | 3 | | |
 | 7 | | 3 | | |
