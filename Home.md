@@ -156,8 +156,8 @@ dig ephec.be TXT +short
 
 | # | Flag | Mission | Où trouvé | Commande / méthode |
 |---|---|---|---|---|
-| 1 | | 1 | | |
-| 2 | | 1 | | |
+| 1 |ACME{robots_cache_le_backup} | 1 | | |
+| 2 |ACME{html_source_oublie} | 1 | | |
 | 3 | | 2 | | |
 | 4 | | 2 | | |
 | 5 | | 2 | | |
